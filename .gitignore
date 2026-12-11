@@ -1,0 +1,8 @@
+# swmm-73796e
+Thumbs.db
+*.tsbuildinfo
+luac.out
+node_modules/
+*.log
+.DS_Store
+# pvzr-73a1
